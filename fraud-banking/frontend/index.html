@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <title>AI Fraud Banking System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOGIN -->
+
+<div id="loginPage" class="center fade">
+  <div class="glass">
+    <h2>🔐 Login</h2>
+    <input id="username" placeholder="Username">
+    <input id="password" type="password" placeholder="Password">
+    <button onclick="login()">Login</button>
+  </div>
+</div>
+
+<!-- DASHBOARD -->
+
+<div id="dashboard" class="hidden fade">
+
+  <nav>
+    <h2>💳 Fraud Intelligence System</h2>
+    <button onclick="logout()">Logout</button>
+  </nav>
+
+  <div class="topbar">
+    <div class="glass small">
+      💰 Balance: <span id="balance">₹0</span>
+    </div>
+    <div class="glass small" id="stats">
+      Stats loading...
+    </div>
+  </div>
+
+  <div class="container">
+
+```
+<!-- INPUT -->
+<div class="glass card">
+  <h3>Add Transaction</h3>
+  <input id="amount" type="number" placeholder="Enter Amount">
+  <button onclick="analyze()">Analyze</button>
+  <button onclick="simulateFraud()">Simulate Fraud</button>
+</div>
+
+<!-- RESULT -->
+<div class="glass card">
+  <h3>Fraud Score</h3>
+  <div class="meter">
+    <div id="bar"></div>
+  </div>
+  <div id="result">No data</div>
+</div>
+
+<!-- HISTORY -->
+<div class="glass card">
+  <h3>Activity Feed</h3>
+  <div id="history"></div>
+</div>
+```
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
